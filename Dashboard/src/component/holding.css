@@ -1,0 +1,105 @@
+.order-table {
+  width: 100%;
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 1rem;
+}
+
+.order-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.order-table th,
+.order-table td {
+  text-align: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+}
+
+/* ✅ Mobile stacked card view */
+@media (max-width: 768px) {
+  .order-table table,
+  .order-table thead,
+  .order-table tbody,
+  .order-table th,
+  .order-table td,
+  .order-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .order-table thead {
+    display: none; /* hide header */
+  }
+
+  .order-table tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0.75rem;
+    background: #fff;
+  }
+
+  .order-table td {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    padding: 0.5rem;
+    border: none;
+  }
+
+  .order-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+  }
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.col {
+  flex: 1;
+  min-width: 150px;
+  text-align: center;
+}
+
+.col h5 {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 576px) {
+  .col h5 {
+    font-size: 1rem;
+  }
+  .col p {
+    font-size: 0.85rem;
+  }
+}
+
+.vertical-graph-container {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  .vertical-graph-container {
+    max-width: 100%;
+  }
+}
+
+.profit {
+  color: green;
+}
+.loss {
+  color: red;
+}

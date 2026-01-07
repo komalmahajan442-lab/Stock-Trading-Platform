@@ -1,0 +1,104 @@
+/* Container for menu */
+.menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+/* Hamburger icon hidden on desktop */
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+/* Menus (desktop view) */
+.menus {
+  display: flex;
+  gap: 20px;
+}
+
+.menus ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menus li {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  color: #333;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.menu:hover {
+  color: #007bff;
+}
+
+.selected {
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* -------- Responsive for Mobile -------- */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block; /* show hamburger */
+  }
+
+  .menus {
+    display: none; /* hide menus by default */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    background: #fff;
+    border-left: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    z-index: 1000;
+  }
+
+  .menus.open {
+    display: flex; /* show when hamburger clicked */
+  }
+
+  .menus ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menus li {
+    justify-content: flex-start;
+  }
+}
